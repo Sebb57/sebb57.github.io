@@ -1,6 +1,6 @@
 function switch_img(orig_img, new_img, new_alt) {
   if (!orig_img.audio) {
-    orig_img.audio = new Audio("sounds/OIIA.mp3");
+    orig_img.audio = new Audio("/sounds/OIIA.mp3");
     orig_img.audio.loop = true;
   }
 
